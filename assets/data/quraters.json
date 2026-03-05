@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "مشاري العفاسي",
+    "identifier": "ar.alafasy",
+    "Server": "https://cdn.islamic.network/quran/audio/128/ar.alafasy"
+  },
+  {
+    "id": 2,
+    "name": "عبدالباسط عبدالصمد",
+    "identifier": "ar.abdulbasitmurattal",
+    "Server": "https://cdn.islamic.network/quran/audio/128/ar.abdulbasitmurattal"
+  },
+  {
+    "id": 3,
+    "name": "محمود خليل الحصري",
+    "identifier": "ar.husary",
+    "Server": "https://cdn.islamic.network/quran/audio/128/ar.husary"
+  },
+  {
+    "id": 4,
+    "name": "ماهر المعيقلي",
+    "identifier": "ar.maaboralmueaqly",
+    "Server": "https://cdn.islamic.network/quran/audio/128/ar.mapiqlybinkaarm"
+  },
+  {
+    "id": 5,
+    "name": "سعود الشريم",
+    "identifier": "ar.saudashuraim",
+    "Server": "https://cdn.islamic.network/quran/audio/128/ar.saaborashuraym"
+  },
+  {
+    "id": 6,
+    "name": "عبدالرحمن السديس",
+    "identifier": "ar.abdurrahmaansudais",
+    "Server": "https://cdn.islamic.network/quran/audio/128/ar.abdurrahmaansudais"
+  },
+  {
+    "id": 7,
+    "name": "أحمد العجمي",
+    "identifier": "ar.ahmedajamy",
+    "Server": "https://cdn.islamic.network/quran/audio/128/ar.ahmedajamy"
+  },
+  {
+    "id": 8,
+    "name": "محمد صديق المنشاوي",
+    "identifier": "ar.minshawi",
+    "Server": "https://cdn.islamic.network/quran/audio/128/ar.minshawi"
+  },
+  {
+    "id": 9,
+    "name": "هاني الرفاعي",
+    "identifier": "ar.haborifai",
+    "Server": "https://cdn.islamic.network/quran/audio/128/ar.haborifai"
+  },
+  {
+    "id": 10,
+    "name": "ياسر الدوسري",
+    "identifier": "ar.yaboraldosari",
+    "Server": "https://cdn.islamic.network/quran/audio/128/ar.yaboraldosari"
+  }
+]
